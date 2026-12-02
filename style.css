@@ -9,3 +9,5 @@ h2{margin:36px 0 12px;font-size:1.25rem}.grid{display:grid;grid-template-columns
 .box{background:#fff;border:1px solid #e3e6ef;border-radius:10px;padding:28px}footer{max-width:1080px;margin:0 auto;padding:24px;font-size:.8rem;color:#6b7387}
 .box h2{margin-top:28px}.box .card{background:#f9fafe}.box ul{padding-left:20px}.note{font-size:.85rem;color:#6b7387;border-left:3px solid #e3e6ef;padding-left:12px;margin-top:20px}
 nav.pn{display:flex;justify-content:space-between;margin-top:24px;gap:12px}
+
+.faq h3{font-size:1rem;margin:18px 0 4px;color:#0f1b3d}.faq p{margin:0 0 8px}
